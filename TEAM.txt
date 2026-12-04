@@ -1,24 +1,24 @@
 // File with team details and who did which part of the code
-SECTION:       S05
+SECTION:       s33
 
-ZIP_FILE:      CS213_A2_Part2_S05_ID1_ID2_ID3_ID4.zip
+ZIP_FILE:       A3_S33_Part1_TAFirstName_20250194_20250619_20253029_20260947.zip
 
-ID1:           20250001
-NAME1:         Full Name
-FILES1:        Memory.h, Memory.cpp
+ID1:            20250194
+NAME1:          Hossam El-Din Amr Ahmed
+FILES1:         Memory_Game.h, Memory_Game.cpp
 
-ID2:           20250002
-NAME2:         Full Name
-FILES2:        CPU.h, CPU.cpp
+ID2:           20250619
+NAME2:         Marcos Safwat Zaki
+FILES2:        main.cpp
 
-ID3:           20250003
-NAME3:         Full Name
-FILES3:        Machine.h, Machine.cpp
+ID3:           20253029
+NAME3:         kareem adel madi
+FILES3:        Numerical_Game.h, Numerical_Game.cpp
 
-ID4:           20250004
-NAME4:         Full Name
-FILES4:        A2-S05-IDs.cpp
+ID4:           20260947 
+NAME4:         Gasser Mohamed Ahmed Mohamed
+FILES4:        (Framework Design, UML)
 
-GITHUB:        https://github.com/...
-VIDEO_DESIGN:  https://youtube.com/...
-VIDEO_GUI:     https://youtube.com/...   (leave blank if no GUI)
+GITHUB:        https://github.com/karemmadi621-hue/CS213-Assignment3
+VIDEO_DESIGN:  TBD
+VIDEO_GUI:     
