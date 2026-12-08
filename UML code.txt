@@ -1,0 +1,65 @@
+classDiagram
+direction TB
+
+class Move {
+  +symbol
+  +x
+  +y
+}
+
+class Board {
+  +update_board()
+  +is_win()
+  +is_draw()
+}
+
+class Player {
+  +choose_move()
+}
+
+class RandomPlayer {
+  +choose_move()
+}
+
+class UI {
+  +get_human_move()
+  +display_board_matrix()
+}
+
+class ConsoleUI {
+  +get_human_move()
+  +display_board_matrix()
+}
+
+class GameEngine {
+  +run()
+  +submit_move()
+  +step_ai()
+}
+
+class XOBoard {
+  +update_board()
+  +is_win()
+  +is_draw()
+}
+
+class XOMinimaxPlayer {
+  +choose_move()
+}
+
+class XOConsoleUI {
+  +get_human_move()
+}
+
+Board <|-- XOBoard
+Player <|-- RandomPlayer
+Player <|-- XOMinimaxPlayer
+UI <|-- ConsoleUI
+ConsoleUI <|-- XOConsoleUI
+
+GameEngine --> Board : uses
+GameEngine --> Player : uses
+GameEngine --> UI : uses
+Board ..> Move : uses
+Player ..> Move : returns
+UI ..> Move : gets
