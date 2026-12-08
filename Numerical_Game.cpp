@@ -87,10 +87,12 @@ std::array<std::shared_ptr<bgf::Player<int>>, 2> NumericalConsoleUI::setup_playe
     std::string name2 = prompt_player_name("Player 2 (Even: 2,4,6,8)");
     bgf::PlayerType type2 = prompt_player_type("Player 2");
 
-    auto make_player = [](const std::string& name, int sym, bgf::PlayerType type) -> std::shared_ptr<bgf::Player<int>> {
-        if (type == bgf::PlayerType::RANDOM) {
+    auto make_player = [](const std::string& name, int sym, bgf::PlayerType type)
+        -> std::shared_ptr<bgf::Player<int>> {
+        if (type == bgf::PlayerType::RANDOM || type == bgf::PlayerType::AI) {
             return std::make_shared<bgf::RandomPlayer<int>>(name, sym);
         }
+
         return std::make_shared<bgf::Player<int>>(name, sym, type);
     };
 
@@ -114,5 +116,6 @@ std::optional<bgf::Move<int>> NumericalConsoleUI::get_human_move(const bgf::Play
         return std::nullopt;
     }
 
+    
     return bgf::Move<int>(x, y, num);
 }

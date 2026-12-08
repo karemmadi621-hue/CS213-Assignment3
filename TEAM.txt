@@ -1,11 +1,11 @@
 // File with team details and who did which part of the code
 SECTION:       s33
 
-ZIP_FILE:       A3_S33_Part1_TAFirstName_20250194_20250619_20253029_20260947.zip
+ZIP_FILE:       A3_S33_Part1_MahytabFirstName_20250194_20250619_20253029_20260947.zip
 
 ID1:            20250194
 NAME1:          Hossam El-Din Amr Ahmed
-FILES1:         Memory_Game.h, Memory_Game.cpp
+FILES1:         Memory XO game.H, Memory XO game.cpp
 
 ID2:           20250619
 NAME2:         Marcos Safwat Zaki
