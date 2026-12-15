@@ -1,4 +1,4 @@
- #pragma once
+#pragma once
 
 #include "BoardGame_Framework.h"
 #include <array>
@@ -10,7 +10,6 @@
 class MisereBoard : public bgf::Board<char> {
 private:
     static constexpr char EMPTY_CELL = '.';
-
     bool has_three_in_a_row(char sym) const;
 
 public:
@@ -26,19 +25,19 @@ public:
     std::vector<bgf::Move<char>> get_valid_moves(char symbol) const override;
 };
 
- 
 class MisereAIPlayer : public bgf::Player<char> {
 private:
     int minimax(
         const bgf::Board<char>& state,
         char current_symbol,
         char ai_symbol,
-        int depth
+        int depth,
+        int alpha,
+        int beta
     ) const;
 
 public:
     MisereAIPlayer(const std::string& name, char symbol);
-
     std::optional<bgf::Move<char>> choose_move() override;
 };
 
