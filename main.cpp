@@ -4,13 +4,13 @@
 #include "Game7_4x4.h"
 #include "Game8_Pyramid.h"
 #include "ObstaclesGame.h"
-#include "Memory_XO_Game.h"
+#include "Memory XO game.h"
 #include "Numerical_Game.h"
 #include "XO_Game.h"
 #include "Diamond_Game.h"
-#include "Four_In_A_Row.h"
+#include "Four In A Row.h"
 #include "Misere_Game.h"
-#include "SUS_Game.h"
+#include "SUS.h"
 #include <iostream>
 #include <memory>
 #include <random>
