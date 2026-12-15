@@ -7,6 +7,10 @@
 #include "Memory_XO_Game.h"
 #include "Numerical_Game.h"
 #include "XO_Game.h"
+#include "Diamond_Game.h"
+#include "Four_In_A_Row.h"
+#include "Misere_Game.h"
+#include "SUS_Game.h"
 #include <iostream>
 #include <memory>
 #include <random>
@@ -336,6 +340,62 @@ void play_xo() {
 }
 
 // =====================================
+// GAME 9: DIAMOND
+// =====================================
+
+void play_diamond() {
+    auto ui = make_shared<DiamondConsoleUI>();
+    auto board = make_shared<DiamondBoard>();
+
+    auto players = ui->setup_players();
+
+    bgf::GameEngine<char> game(board, players, ui);
+    game.run();
+}
+
+// =====================================
+// GAME 10: FOUR IN A ROW
+// =====================================
+
+void play_four_in_a_row() {
+    auto ui = make_shared<FourInARowConsoleUI>();
+    auto board = make_shared<FourInARowBoard>();
+
+    auto players = ui->setup_players();
+
+    bgf::GameEngine<char> game(board, players, ui);
+    game.run();
+}
+
+// =====================================
+// GAME 11: MISERE TIC TAC TOE
+// =====================================
+
+void play_misere() {
+    auto ui = make_shared<MisereConsoleUI>();
+    auto board = make_shared<MisereBoard>();
+
+    auto players = ui->setup_players();
+
+    bgf::GameEngine<char> game(board, players, ui);
+    game.run();
+}
+
+// =====================================
+// GAME 12: SUS
+// =====================================
+
+void play_sus() {
+    auto ui = make_shared<SUSConsoleUI>();
+    auto board = make_shared<SUSBoard>();
+
+    auto players = ui->setup_players();
+
+    bgf::GameEngine<char> game(board, players, ui);
+    game.run();
+}
+
+// =====================================
 // MAIN MENU
 // =====================================
 
@@ -352,6 +412,10 @@ int main() {
         cout << "6. Memory X-O\n";
         cout << "7. Numerical Tic Tac Toe\n";
         cout << "8. Classic X-O\n";
+        cout << "9. Diamond Tic Tac Toe\n";
+        cout << "10. Four In A Row\n";
+        cout << "11. Misere Tic Tac Toe\n";
+        cout << "12. SUS\n";
         cout << "0. Exit\n";
         cout << "Choose game: ";
 
@@ -370,6 +434,10 @@ int main() {
             case 6: play_memory_xo(); break;
             case 7: play_numerical(); break;
             case 8: play_xo(); break;
+            case 9: play_diamond(); break;
+            case 10: play_four_in_a_row(); break;
+            case 11: play_misere(); break;
+            case 12: play_sus(); break;
             case 0:
                 cout << "Goodbye!\n";
                 return 0;
