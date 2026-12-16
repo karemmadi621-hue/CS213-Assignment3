@@ -20,5 +20,5 @@ NAME4:         Gasser Mohamed Ahmed Mohamed
 FILES4:        (Framework Design, UML)
 
 GITHUB:        https://github.com/karemmadi621-hue/CS213-Assignment3
-VIDEO_DESIGN:  TBD
-VIDEO_GUI:     
+VIDEO_DESIGN:  https://youtu.be/jJTqn_Gyxt8
+VIDEO_GUI:     https://youtu.be/jJTqn_Gyxt8
