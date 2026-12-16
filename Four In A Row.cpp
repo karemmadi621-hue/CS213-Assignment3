@@ -1,4 +1,4 @@
-#include "Four_In_A_Row.h"
+#include "Four In A Row.h"
 #include <algorithm>
 #include <cstdlib>
 #include <iostream>
